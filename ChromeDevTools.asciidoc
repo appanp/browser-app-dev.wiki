@@ -21,4 +21,26 @@ See if you can follow the instructions there to get a larger list of reservation
 
 Hint: If you're on Windows, cURL may not be accessible from your terminal! The easiest way to get a unix-like terminal on Windows is to install git for windows (https://git-scm.com/download/win), then fire up "Git Bash". That should have cURL installed by default
 
+## Local Storage Exercise
+
+Section 2, Lecture 10
+Try editing local storage directly! Go to http://todomvc.com/examples/vanillajs/, and type in a few todos
+
+Then, open devtools and go to Application -> Local Storage, and modify some of the todos in the JSON string. Refresh the page, and if all goes well, you should see your modified todo list.
+
+Bonus: Look at the JSON in local storage, and try to figure out the pattern, and add an additional Todo.
+
+Bonus 2: Check out your other favorite sites to see what type of cookies and local storage that they have attached to your browser.
+
+## Styling Editors Exercise
+
+Section 2, Lecture 17
+Go to your favorite website. Maybe it's Reddit or HackerNews or Google News. Use each one of the style editors to modify contents of the page. Make sure to add
+
+-color ("background-color" or "color" for text color)
+-text-shadow
+-box-shadow
+-transition editor*
+
+*It might be hard to find a page with an animation, so use http://codepen.io/TheRoccoB/pen/zZLNwB if you get jammed up.
 
