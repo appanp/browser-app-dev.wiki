@@ -1,0 +1,24 @@
+
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+# Chrome Developer Tools
+
+toc::[]
+
+## Analyzing Network Requests/Responses
+
+Network Calls Exercise
+Section 2, Lecture 12
+This exercise is a bit harder than some of the last ones!
+
+Check out this article on how to "hack" network calls to Yelp.
+
+https://medium.com/@theroccob/hacking-yelp-w-chrome-devtools-to-find-a-better-dinner-reservation-2f7d8e1ecab5
+
+See if you can follow the instructions there to get a larger list of reservations.
+
+Hint: If you're on Windows, cURL may not be accessible from your terminal! The easiest way to get a unix-like terminal on Windows is to install git for windows (https://git-scm.com/download/win), then fire up "Git Bash". That should have cURL installed by default
+
+
